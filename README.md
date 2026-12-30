@@ -1,62 +1,47 @@
-# 💫 About Me:
+<div align="center">
 
-## 👋 Hey there! I'm a CSE (AI & ML) Student
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=200&section=header&text=Tanushree%20Gadalay&fontSize=44&fontColor=ffffff&fontAlignY=38" width="100%" alt="header"/>
 
-🎓 B.Tech 2nd Year | Computer Science (AI & ML)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=6A5ACD&center=true&vCenter=true&width=520&lines=CSE+(AI+%26+ML)+Student;Future+AI%2FML+Engineer;Learning+by+building" alt="typing intro"/>
 
-💻 I have experience with:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/TanushreeGadalay)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/tanushree_0807)
+[![Reddit](https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white)](https://reddit.com/user/TanushreeGadalay)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tanugadalay@gmail.com)
 
-C • C++ • Java • Python • JavaScript • HTML • CSS
+</div>
 
-🤖 Currently exploring:
+## 🧠 About Me
 
-Artificial Intelligence • Machine Learning • Deep Learning
+```python
+class Tanushree:
+    role      = "B.Tech 3rd Year, CSE (AI & ML)"
+    exploring = ["Artificial Intelligence", "Machine Learning", "Deep Learning"]
+    goal      = "Become a skilled AI/ML Engineer and build impactful solutions"
+```
 
-🌱 Passionate about building projects and continuously learning new technologies.
+## 🛠️ Tech Stack
 
-⚡ Goal: To become a skilled AI/ML Engineer and build impactful solutions.
+<div align="center">
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,html,css,git,github" alt="tech stack"/>
+</div>
 
----
+## 📊 GitHub Stats
 
-## 🌐 Connect With Me:
+<div align="center">
+<img height="165" src="https://github-stats-extended.vercel.app/api?username=TanushreeGadalay&show_icons=true&theme=tokyonight" alt="GitHub stats"/>
+<img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=TanushreeGadalay&layout=compact&theme=tokyonight" alt="Top languages"/>
+<br/>
+<img src="https://streak-stats.demolab.com?user=TanushreeGadalay&theme=tokyonight" alt="GitHub streak"/>
+</div>
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tanushree_0807)
+## 🐍 My Contributions
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/TanushreeGadalay)
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TanushreeGadalay/TanushreeGadalay/output/snake-dark.svg"/>
+  <img src="https://raw.githubusercontent.com/TanushreeGadalay/TanushreeGadalay/output/snake.svg" alt="contribution snake"/>
+</picture>
+</div>
 
-[![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/TanushreeGadalay)
-
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:tanugadalay@gmail.com)
-
----
-
-# 📊 GitHub Stats:
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=TanushreeGadalay&show_icons=true&theme=dark&hide_border=false)
-
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=TanushreeGadalay&theme=dark&hide_border=false)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=TanushreeGadalay&theme=dark&hide_border=false&layout=compact)
-
----
-
-## 🏆 GitHub Trophies
-
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=TanushreeGadalay&theme=radical&no-frame=false&no-bg=false&margin-w=4)
-
----
-
-### ✍️ Random Dev Quote
-
-![Dev Quote](https://quotes-github-readme.vercel.app/api?type=vertical&theme=radical)
-
----
-
-### 🔝 Top Contributed Repo
-
-![Top Contributed Repo](https://github-contributor-stats.vercel.app/api?username=TanushreeGadalay&limit=5&theme=dark&combine_all_yearly_contributions=true)
-
----
-
-[![Profile Views](https://visitcount.itsvg.in/api?id=TanushreeGadalay&icon=0&color=0)](https://visitcount.itsvg.in)
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,100:2575fc&height=100&section=footer" width="100%" alt="footer"/>
